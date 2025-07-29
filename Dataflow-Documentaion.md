@@ -1,9 +1,3 @@
-Of course. This data flow documentation, complete with use case diagrams, will serve as the master guide for how information moves through your platform. It clearly illustrates the "Trust Broker" model in action.
-
-The documentation is written in Markdown and uses the Mermaid syntax for diagrams, which renders perfectly on GitHub and can be easily exported.
-
----
-
 # System Data Flow Documentation
 
 **Version:** 1.0
